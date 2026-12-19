@@ -1,33 +1,5 @@
 [
   {
-    "timestamp": "2026-07-10T15:25:50.593Z",
-    "site": "emploi-sn",
-    "url": "https://www.emploi.sn/offres",
-    "error": "timeout of 15000ms exceeded",
-    "type": "scrape_error"
-  },
-  {
-    "timestamp": "2026-07-10T15:26:00.952Z",
-    "site": "galsen-ji",
-    "url": "https://galsen-ji.com/emplois/",
-    "error": "getaddrinfo ENOTFOUND galsen-ji.com",
-    "type": "scrape_error"
-  },
-  {
-    "timestamp": "2026-07-10T15:26:18.238Z",
-    "site": "rekrute-sn",
-    "url": "https://www.rekrute.com/offres-emploi-senegal.html",
-    "error": "Request failed with status code 404",
-    "type": "scrape_error"
-  },
-  {
-    "timestamp": "2026-07-11T08:42:20.671Z",
-    "site": "emploi-sn",
-    "url": "https://www.emploi.sn/offres",
-    "error": "timeout of 15000ms exceeded",
-    "type": "scrape_error"
-  },
-  {
     "timestamp": "2026-07-11T08:42:31.106Z",
     "site": "galsen-ji",
     "url": "https://galsen-ji.com/emplois/",
@@ -6997,6 +6969,34 @@
     "site": "rekrute-sn",
     "url": "https://www.rekrute.com/offres-emploi-senegal.html",
     "error": "Request failed with status code 500",
+    "type": "scrape_error"
+  },
+  {
+    "timestamp": "2026-12-19T17:24:53.951Z",
+    "site": "emploi-sn",
+    "url": "https://www.emploi.sn/offres",
+    "error": "timeout of 15000ms exceeded",
+    "type": "scrape_error"
+  },
+  {
+    "timestamp": "2026-12-19T17:25:03.865Z",
+    "site": "galsen-ji",
+    "url": "https://galsen-ji.com/emplois/",
+    "error": "getaddrinfo ENOTFOUND galsen-ji.com",
+    "type": "scrape_error"
+  },
+  {
+    "timestamp": "2026-12-19T17:25:13.784Z",
+    "site": "africarh",
+    "url": "https://www.africarh.com/offres-emploi/senegal/",
+    "error": "connect ETIMEDOUT 92.112.198.130:443; connect ENETUNREACH 2a02:4780:4f:c535:7de:dad1:cd51:dedd:443 - Local (:::0); connect ETIMEDOUT 148.135.128.68:443; connect ENETUNREACH 2a02:4780:4e:feaa:5912:e1ee:22d9:e653:443 - Local (:::0)",
+    "type": "scrape_error"
+  },
+  {
+    "timestamp": "2026-12-19T17:25:27.383Z",
+    "site": "rekrute-sn",
+    "url": "https://www.rekrute.com/offres-emploi-senegal.html",
+    "error": "Request failed with status code 404",
     "type": "scrape_error"
   }
 ]
